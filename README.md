@@ -21,8 +21,8 @@ Impulse Play is a mobile app, delivered as an interactive Figma prototype, that 
 
 ## How to view and test the prototype
 Impulse Play is a Figma prototype; there is nothing to install.
-Open the Figma file: https://www.figma.com/design/hAlllzUwlDxUD1ux9usLp8/Prototype (need a free Figma account).
-Go to the Prototype page and press Play (or open the prototype share [link](https://www.figma.com/proto/hAlllzUwlDxUD1ux9usLp8/Prototype?node-id=91-54&p=f&t=2QFGCsT6ClSt8RHM-1&scaling=scale-down&content-scaling=fixed&page-id=19%3A2&starting-point-node-id=91%3A54), no figma account required for testing prototype). The flow “Main flow” starts at Welcome.
-Use it like a phone app: tap buttons, cards and tabs. Text fields are pre-filled and cannot be typed into. Tap an empty area to highlight clickable spots. Press R to restart.
-Suggested paths: Welcome → Sign Up → Home → Start Finding (Solo) / Create a Party→ Proposed Game → Pay; Home → party invite → Join party; My Games → Past → Rate a Game; Friends → Add Friend.
-Some elements are visual only (e.g. Game chat, Directions, most friend rows).
+1. Open the Figma file: [link](https://www.figma.com/design/hAlllzUwlDxUD1ux9usLp8/Prototype) (need a free Figma account).
+2. Go to the Prototype page and press Play (or open the prototype share [link](https://www.figma.com/proto/hAlllzUwlDxUD1ux9usLp8/Prototype?node-id=91-54&p=f&t=2QFGCsT6ClSt8RHM-1&scaling=scale-down&content-scaling=fixed&page-id=19%3A2&starting-point-node-id=91%3A54), no figma account required for testing prototype). The flow “Main flow” starts at Welcome.
+3. Use it like a phone app: tap buttons, cards and tabs. Text fields are pre-filled and cannot be typed into. Tap an empty area to highlight clickable spots. Press R to restart.
+4. Suggested paths: Welcome → Sign Up → Home → Start Finding (Solo) / Create a Party→ Proposed Game → Pay; Home → party invite → Join party; My Games → Past → Rate a Game; Friends → Add Friend.
+5. Some elements are visual only (e.g. Game chat, Directions, most friend rows).
