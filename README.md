@@ -10,10 +10,10 @@
 | Hung Le | 300417350 | laic17@student.douglascollege.ca |
 | Steven Anderson | 300414292 | andersons23@student.douglascollege.ca |
 
-Sport Match Making Survey:
+Sport Match Making Survey (respondent data inside the reports folder):
 https://forms.gle/jWQ8uUYoYn4RL3UY6
 
-Prototype Feedback Form:
+Prototype Feedback Form (respondent data inside the reports folder):
 https://forms.gle/oaxWHq1eMMGvqnNu7
 
 ## What is Impulse Play?
